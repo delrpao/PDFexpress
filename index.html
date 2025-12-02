@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF Express</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>PDF Express</h1>
+  </header>
+
+  <main>
+    <div class="toolbar">
+      <input type="text" id="pdfName" placeholder="Nombre del PDF">
+
+      <select id="sizeSelect">
+        <option value="10">10 pt</option>
+        <option value="12">12 pt</option>
+        <option value="14" selected>14 pt</option>
+        <option value="16">16 pt</option>
+        <option value="18">18 pt</option>
+        <option value="20">20 pt</option>
+      </select>
+
+      <select id="fontSelect">
+        <option value="Arial">Arial</option>
+        <option value="Courier">Courier</option>
+        <option value="Times New Roman">Times New Roman</option>
+      </select>
+
+      <button data-cmd="bold">B</button>
+      <button data-cmd="italic">I</button>
+      <button data-cmd="underline">U</button>
+      <button data-cmd="insertUnorderedList">• Lista</button>
+      <button data-cmd="insertOrderedList">1. Lista</button>
+
+      <button id="downloadBtn">Descargar PDF</button>
+      <button id="shareBtn">Compartir PDF</button>
+    </div>
+
+    <!-- Editor tipo hoja de PDF -->
+    <div id="editor" contenteditable="true" spellcheck="true" class="pdf-page"></div>
+  </main>
+
+  <footer>
+    <p>PDF Express © 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background-color: #222;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+  justify-content: center;
+}
+
+.toolbar button,
+.toolbar select,
+.toolbar input[type="text"] {
+  padding: 7px 12px;
+  font-size: 14px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  background-color: #fff;
+  transition: 0.2s;
+}
+
+.toolbar button.active {
+  background-color: #007bff;
+  color: #fff;
+  border-color: #007bff;
+}
+
+.toolbar button:hover,
+.toolbar select:hover,
+.toolbar input[type="text"]:hover {
+  background-color: #e6e6e6;
+}
+
+/* Editor tipo hoja PDF */
+.pdf-page {
+  width: 794px; /* A4 72pt ≈ 11in */
+  min-height: 1123px; /* A4 72pt ≈ 16in */
+  margin: 20px auto;
+  padding: 40px;
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-size: 14pt;
+  line-height: 1.4;
+  font-family: Arial, sans-serif;
+  overflow: auto;
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 0.9rem;
+  color: #666;
+  background-color: #f1f1f1;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .pdf-page {
+    width: 95%;
+    min-height: 600px;
+    padding: 20px;
+  }
+  .toolbar {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
